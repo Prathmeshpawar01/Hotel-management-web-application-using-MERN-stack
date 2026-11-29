@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hotel Experience Portal
 
 **E-Portal for Enhancing Hotel Experience**: a full-stack hotel website and management system built with the MERN stack (MongoDB, Express, React, Node.js) and AI features powered by the Anthropic Claude API. Final-year B.Tech Information Technology project.
@@ -410,3 +411,7 @@ Use [docs/TESTING.md](docs/TESTING.md) to run and record these checks, and fix a
 - Sample photos: Unsplash (Unsplash License). Replace them with the hotel's own photos for real use.
 - Hotel name, address, and contact details in the sample data are placeholders.
 - Built as an academic project.
+=======
+# Hotel-management-web-application-using-MERN-stack
+A full-stack Hotel Management System developed using the MERN Stack (MongoDB, Express.js, React.js, and Node.js). This project helps manage hotel bookings, room availability, customer details, and hotel operations through a user-friendly interface.
+>>>>>>> 8271f54eb4fd7cc0e76f3f7984f346527b4183f1
