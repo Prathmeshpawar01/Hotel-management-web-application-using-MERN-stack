@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment files (never commit real secrets)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build output and caches
+dist/
+build/
+coverage/
+.vite/
+*.log
+npm-debug.log*
+
+# Uploaded images (keep the folder, ignore the files)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

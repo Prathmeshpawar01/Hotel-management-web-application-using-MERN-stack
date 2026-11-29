@@ -1,0 +1,14 @@
+// One place to import every model from.
+export { default as User } from './User.js';
+export { default as HotelInformation } from './HotelInformation.js';
+export { default as Room } from './Room.js';
+export { default as RoomNightLock } from './RoomNightLock.js';
+export { default as RoomBooking } from './RoomBooking.js';
+export { default as FoodCategory } from './FoodCategory.js';
+export { default as FoodItem } from './FoodItem.js';
+export { default as FoodOrder } from './FoodOrder.js';
+export { default as CateringRequest } from './CateringRequest.js';
+export { default as Service } from './Service.js';
+export { default as Review } from './Review.js';
+export { default as ReviewSummary } from './ReviewSummary.js';
+export { default as Payment } from './Payment.js';
